@@ -42,10 +42,6 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.SourceLink.GitHub" />
-	</ItemGroup>
-
-	<ItemGroup>
 		<Compile Include="..\FileReader.Shared\ImageData\IBaseRow.cs">
 			<Link>CorDirectory\Interface\IBaseRow.cs</Link>
 		</Compile>
@@ -82,5 +78,16 @@
 		<Compile Include="..\FileReader.Shared\ImageLoader\StreamLoader.cs">
 			<Link>ImageLoader\StreamLoader.cs</Link>
 		</Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageVersion Update="SonarAnalyzer.CSharp" Version="10.38.0.16364" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="SonarAnalyzer.CSharp">
+	    <PrivateAssets>all</PrivateAssets>
+	    <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+	  </PackageReference>
 	</ItemGroup>
 </Project>
